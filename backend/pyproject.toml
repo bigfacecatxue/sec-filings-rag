@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "rag-engine"
 version = "0.1.0"
-description = "Enterprise RAG Engine"
+description = "SEC Filings RAG"
 requires-python = ">=3.12"
 dependencies = [
     "fastapi>=0.115",

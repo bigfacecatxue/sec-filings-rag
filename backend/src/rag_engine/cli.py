@@ -192,7 +192,7 @@ def main() -> None:
     """CLI entry point."""
     parser = argparse.ArgumentParser(
         prog="rag-engine",
-        description="Enterprise RAG Engine — ingest PDFs and ask questions",
+        description="SEC Filings RAG — ingest PDFs and ask questions",
     )
     subparsers = parser.add_subparsers(dest="command", required=True)
 

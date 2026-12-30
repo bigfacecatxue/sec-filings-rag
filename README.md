@@ -1,4 +1,4 @@
-# Enterprise RAG Engine
+# SEC Filings RAG
 
 A retrieval-augmented generation (RAG) engine for querying financial documents (e.g. SEC filings, annual reports). Ingest PDFs, then ask questions and get sourced answers powered by Claude.
 
@@ -32,8 +32,8 @@ Question ─→ Query Expansion + Filing Selection ─→ Hybrid Search (RRF) �
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/bigfacecatxue/enterprise-rag-engine.git
-cd enterprise-rag-engine
+git clone https://github.com/bigfacecatxue/sec-filings-rag.git
+cd sec-filings-rag
 ```
 
 ### 2. Install dependencies
@@ -182,7 +182,7 @@ cd backend
 ## Project Structure
 
 ```
-enterprise-rag-engine/
+sec-filings-rag/
 └── backend/
     ├── pyproject.toml
     ├── src/rag_engine/

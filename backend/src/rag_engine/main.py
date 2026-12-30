@@ -16,7 +16,7 @@ async def lifespan(app: FastAPI) -> AsyncIterator[None]:
     await app.state.store.close()
 
 
-app = FastAPI(title="Enterprise RAG Engine", lifespan=lifespan)
+app = FastAPI(title="SEC Filings RAG", lifespan=lifespan)
 
 app.include_router(health.router)
 app.include_router(query.router)
